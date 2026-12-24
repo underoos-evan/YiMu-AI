@@ -1,0 +1,16 @@
+# 运行时核心依赖（Python 3.12 / Windows 64 位）
+PySide6>=6.8,<7
+faster-whisper>=1.2.1
+pysubs2>=1.9.1
+requests>=2.32.0
+numpy>=2.0.0
+scipy>=1.14.0
+soundfile>=0.13.0
+fonttools>=4.55.0
+huggingface_hub>=0.27.0
+sherpa-onnx>=2.0.0
+truststore>=0.10.0
+
+# ONNX Runtime：有 NVIDIA CUDA 12 环境时保留 onnxruntime-gpu；
+# 纯 CPU 环境可将其替换为 onnxruntime>=1.20.0
+onnxruntime-gpu>=1.23.0

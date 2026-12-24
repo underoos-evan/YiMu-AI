@@ -1,0 +1,6 @@
+Kim Vocal 2 (MDX-Net) by Kimberley Jensen
+https://github.com/KimberleyJensen/kmdx-net_music-source-separation/issues/3
+Original unmodified weights
+https://github.com/TRvlvr/model_repo/releases/download/all_public_uvr_models/Kim_Vocal_2.onnx
+Parameters
+https://github.com/TRvlvr/application_data/blob/main/mdx_model_data/model_data.json

@@ -1,0 +1,8 @@
+Multilingual terminology data
+Wikidata contributors. Structured labels from https://www.wikidata.org/ (CC0 1.0)
+https://www.wikidata.org/wiki/Wikidata:Licensing
+https://creativecommons.org/publicdomain/zero/1.0/
+Each record contains domain, English lookup title, curated Simplified Chinese reference name, Wikidata Q identifier where available, and language labels.
+An item can be visited at https://www.wikidata.org/wiki/ followed by the identifier.
+The local reference names, categories and abbreviations contributed for this dictionary are also offered under CC0 1.0. No endorsement is implied.
+Data contains names, not source articles or artwork.
