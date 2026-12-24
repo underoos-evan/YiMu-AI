@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 使用交流与问答 / Q&A Discussions
+    url: https://github.com/underoos-evan/YiMu-AI/discussions
+    about: 使用疑问、参数搭配、本地模型配置与经验分享请前往 Discussions

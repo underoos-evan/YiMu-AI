@@ -2,6 +2,11 @@
 
 [简体中文](README.md) | **English**
 
+[![Release](https://img.shields.io/github/v/release/underoos-evan/YiMu-AI?style=flat-square&color=e67e22)](https://github.com/underoos-evan/YiMu-AI/releases)
+[![License](https://img.shields.io/github/license/underoos-evan/YiMu-AI?style=flat-square&color=3b82f6)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)
+
 A local Windows 64-bit video subtitle workbench built with PySide6. It combines soft-subtitle extraction, speech recognition with vocal-separation re-listening, hard-subtitle OCR, cloud and local GPU translation, semantic segmentation, timeline editing, and hardsub / multi-track MKV export in one desktop application.
 
 - **Current Version**: `2.6.7`

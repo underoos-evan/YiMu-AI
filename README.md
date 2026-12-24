@@ -2,6 +2,11 @@
 
 **简体中文** | [English](README_EN.md)
 
+[![Release](https://img.shields.io/github/v/release/underoos-evan/YiMu-AI?style=flat-square&color=e67e22)](https://github.com/underoos-evan/YiMu-AI/releases)
+[![License](https://img.shields.io/github/license/underoos-evan/YiMu-AI?style=flat-square&color=3b82f6)](LICENSE)
+![Platform](https://img.shields.io/badge/Platform-Windows%20x64-0078D6?style=flat-square)
+![Python](https://img.shields.io/badge/Python-3.12-3776AB?style=flat-square)
+
 Windows 64 位本地视频字幕工作台，把软字幕提取、语音识别与人声分离复听、画面硬字幕 OCR、云端与本地显卡翻译、语义断句校对、时间轴编辑以及硬压/MKV 封装整合进一个 PySide6 桌面程序。
 
 - **当前版本**：`2.6.7`

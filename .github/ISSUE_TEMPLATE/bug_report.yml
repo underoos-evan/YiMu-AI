@@ -1,0 +1,49 @@
+name: Bug Report / 问题反馈
+description: 反馈程序报错、闪退、识别/翻译/导出异常
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: 软件版本 / Version
+      placeholder: "例如：2.6.7（单文件 EXE 或源码运行）"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: 系统与显卡环境 / OS & GPU
+      placeholder: "例如：Windows 11 24H2 / RTX 4060 (CUDA) 或纯 CPU"
+    validations:
+      required: true
+  - type: dropdown
+    id: module
+    attributes:
+      label: 涉及模块 / Module
+      options:
+        - 语音识别 / 人声分离 (Whisper / UVR)
+        - 画面 OCR (PaddleOCR)
+        - API 翻译 / 本地显卡翻译 (llama.cpp)
+        - 断句 / 术语库 / 字幕校对
+        - 压制导出 (MP4 / MOV / MKV / SRT / ASS)
+        - 界面语言 / 安装与首次解包
+        - 其他
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: 复现步骤 / Steps to Reproduce
+      placeholder: |
+        1. 导入什么格式/语种的视频或字幕
+        2. 选择了哪些识别/翻译/导出参数
+        3. 点击哪个按钮后出现异常
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: 报错信息或截图 / Error Logs or Screenshots
+      description: 请勿粘贴个人 API Key 或私密字幕正文
+      placeholder: 粘贴任务记录报错信息，或直接拖入截图
